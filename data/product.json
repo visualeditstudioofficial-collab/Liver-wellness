@@ -1,0 +1,216 @@
+{
+  "product_name": "Liver Wellness",
+  "category": "Herbal Supplement",
+  "tagline": "Detoxify. Repair. Protect.",
+  "description": "Advanced Liver Support supplement designed to detoxify, repair, and protect liver function. Crafted from ancient Ayurvedic wisdom with modern scientific precision.",
+  "hero_cta_buttons": [
+    { "label": "Buy Now — ₹1199", "type": "primary", "action": "buy" },
+    { "label": "Talk to Expert", "type": "secondary", "action": "whatsapp" }
+  ],
+  "nav_links": [
+    { "label": "Benefits", "href": "#benefits" },
+    { "label": "Ingredients", "href": "#ingredients" },
+    { "label": "Certifications", "href": "#certifications" },
+    { "label": "Pricing", "href": "#pricing" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "ingredients": [
+    {
+      "name": "Kutki Extract",
+      "description": "Powerful hepatoprotective herb for liver detox",
+      "icon": "Leaf"
+    },
+    {
+      "name": "Dandelion Extract",
+      "description": "Promotes bile flow and digestive health",
+      "icon": "Flower2"
+    },
+    {
+      "name": "Kalmegh Extract",
+      "description": "Bitter tonic for liver protection and immunity",
+      "icon": "Shield"
+    },
+    {
+      "name": "Bhui Amla Extract",
+      "description": "Renowned liver tonic used in traditional medicine",
+      "icon": "Sparkles"
+    },
+    {
+      "name": "Punamava Extract",
+      "description": "Supports healthy fluid balance and liver function",
+      "icon": "Droplets"
+    },
+    {
+      "name": "Curcumin",
+      "description": "Anti-inflammatory powerhouse from turmeric root",
+      "icon": "Sun"
+    },
+    {
+      "name": "Piperine",
+      "description": "Enhances absorption of all active ingredients",
+      "icon": "Zap"
+    }
+  ],
+  "dosage": "1 tablet twice a day, 30 minutes before meals with water or as directed by a physician.",
+  "benefits": [
+    {
+      "title": "Deep Detoxification",
+      "description": "Helps flush out toxins and harmful substances from the liver",
+      "icon": "Trash2"
+    },
+    {
+      "title": "Cell Repair & Regeneration",
+      "description": "Supports liver cell repair and regeneration for long-term health",
+      "icon": "HeartPulse"
+    },
+    {
+      "title": "Liver Protection",
+      "description": "Protects liver from damage caused by alcohol, pollutants, and free radicals",
+      "icon": "ShieldCheck"
+    },
+    {
+      "title": "Better Digestion",
+      "description": "Improves digestion, metabolism, and nutrient absorption",
+      "icon": "Utensils"
+    },
+    {
+      "title": "Enhanced Bile Flow",
+      "description": "Enhances bile production and aids efficient fat metabolism",
+      "icon": "Activity"
+    },
+    {
+      "title": "Reduces Bloating",
+      "description": "Supports healthy fluid balance and reduces bloating and water retention",
+      "icon": "Wind"
+    }
+  ],
+  "trust_badges": [
+    { "label": "100% Natural", "icon": "Leaf" },
+    { "label": "Veg Tablets", "icon": "Sprout" },
+    { "label": "No Side Effects", "icon": "CheckCircle" },
+    { "label": "Ayurvedic Formula", "icon": "FlaskConical" }
+  ],
+  "storage_instructions": [
+    "Store in a cool and dry place",
+    "Keep away from children",
+    "Do not exceed recommended dosage without consulting a physician"
+  ],
+  "additional_notes": [
+    "Capsule shell color may vary based on availability",
+    "Maintain proper nutrition while using the product"
+  ],
+  "pack_size": "60 Veg Tablets",
+  "product_type": "Pure Herbal Product",
+  "certifications": [
+    {
+      "name": "GMP Certified",
+      "authority": "Good Manufacturing Practices",
+      "type": "Manufacturing Standard",
+      "icon": "BadgeCheck"
+    },
+    {
+      "name": "Lab Tested",
+      "authority": "Quality Tested",
+      "type": "Quality Assurance",
+      "icon": "FlaskConical"
+    },
+    {
+      "name": "ISO Certified",
+      "authority": "International Organization for Standardization",
+      "type": "Quality Management Standard",
+      "icon": "Award"
+    },
+    {
+      "name": "FSSAI Licensed",
+      "authority": "Food Safety and Standards Authority of India",
+      "license_number": "2282612800019",
+      "icon": "ShieldCheck"
+    },
+    {
+      "name": "AYUSH Approved",
+      "authority": "AYUSH Ministry, Government of India",
+      "license_number": "Ayur 543-Kr",
+      "icon": "Star"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Ramesh Sharma",
+      "location": "Delhi",
+      "rating": 5,
+      "review": "My liver enzyme levels normalized within 6 weeks. Doctor was impressed. Highly recommended!",
+      "avatar": "RS"
+    },
+    {
+      "name": "Priya Menon",
+      "location": "Bangalore",
+      "rating": 5,
+      "review": "Had fatty liver issues for years. This supplement along with diet changes made a huge difference.",
+      "avatar": "PM"
+    },
+    {
+      "name": "Anil Gupta",
+      "location": "Mumbai",
+      "rating": 5,
+      "review": "Natural ingredients, no side effects. Digestion improved dramatically in just 3 weeks.",
+      "avatar": "AG"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long does it take to see results?",
+      "answer": "Most users notice improvements in digestion within 2–3 weeks. For deeper liver support and detox benefits, consistent use for 8–12 weeks is recommended."
+    },
+    {
+      "question": "Is it safe for daily use?",
+      "answer": "Yes, Liver Wellness is formulated from pure herbal extracts and is safe for regular use. Always follow the recommended dosage or consult your physician."
+    },
+    {
+      "question": "Can I take it with other medications?",
+      "answer": "While the product is natural, we recommend consulting your doctor if you are on prescription medications to avoid any potential interactions."
+    },
+    {
+      "question": "Is it suitable for vegetarians?",
+      "answer": "Absolutely. Liver Wellness comes in 100% veg tablets with no animal-derived ingredients."
+    },
+    {
+      "question": "What if I miss a dose?",
+      "answer": "Simply take the next dose at the scheduled time. Do not double the dose to compensate for a missed one."
+    }
+  ],
+  "manufacturer": {
+    "name": "BIOJI",
+    "address": "North 24 Parganas, West Bengal - 743126"
+  },
+  "marketer": {
+    "name": "SUCCESS EAGLE GLOBAL MARKETING PVT. LTD.",
+    "address": "Ranaghat, West Bengal - 741201"
+  },
+  "contact_details": {
+    "website": "https://ayurnnath.com",
+    "email": "ayurnnath.23@gmail.com",
+    "phone": "+918918541158",
+    "phone_display": "+91 8918541158"
+  },
+  "license": {
+    "manufacturing_license": "Ayur 543-Kr",
+    "fssai_license_number": "2282612800019"
+  },
+  "batch_details": {
+    "batch_number": "B/SEGM/LIV-01",
+    "manufacturing_date": "March 2025",
+    "expiry_date": "February 2027"
+  },
+  "pricing": {
+    "mrp": 1199,
+    "currency": "INR",
+    "symbol": "₹",
+    "original_price": 1599,
+    "discount_label": "25% OFF",
+    "buy_link": "https://wa.me/918918541158?text=I%20want%20to%20order%20Liver%20Wellness",
+    "cta_buttons": [
+      { "label": "Order on WhatsApp", "type": "primary", "action": "whatsapp" },
+      { "label": "Call to Order", "type": "secondary", "action": "call" }
+    ]
+  }
+}
